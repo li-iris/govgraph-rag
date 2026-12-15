@@ -1,0 +1,27 @@
+# 密钥
+.env
+
+# Python
+__pycache__/
+.venv/
+
+# UNSW 官网文件：只提供下载脚本（11、18），不在仓库里转载原文
+real_pdfs/
+*.pdf
+real_docs*.jsonl
+real_chunks_*.jsonl
+
+# 由客户测试数据集生成的文档和题目：客户数据不公开
+docs/
+chunks.jsonl
+qa.jsonl
+qa_hard.jsonl
+
+# 向量缓存、运行结果（可重新生成）
+*.npy
+qa_gen_partial.jsonl
+qa_big_raw.jsonl
+qa_big_reviewed_v1.jsonl
+agent_real.jsonl
+diagnose.jsonl
+*.log

@@ -1,0 +1,4 @@
+numpy
+fastembed
+pypdf
+openai

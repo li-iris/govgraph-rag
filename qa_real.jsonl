@@ -1,0 +1,45 @@
+{"q": "What is the quorum for the Audit Committee?", "answer": "quorum for the Audit Committee is two", "type": "plain", "doc": "audit-committee-tor"}
+{"q": "How many members need to be present for audit committee decisions to be valid?", "answer": "quorum for the Audit Committee is two", "type": "para", "doc": "audit-committee-tor"}
+{"q": "Who chairs the Audit Committee?", "answer": "Luan Atkinson", "type": "plain", "doc": "audit-committee-tor"}
+{"q": "Does the Audit Committee have delegated financial powers?", "answer": "does not have executive powers or any delegated financial powers", "type": "plain", "doc": "audit-committee-tor"}
+{"q": "Can the audit committee approve spending on its own?", "answer": "does not have executive powers or any delegated financial powers", "type": "para", "doc": "audit-committee-tor"}
+{"q": "What is the maximum size of the Finance and Strategy Committee?", "answer": "Composition – maximum 9", "type": "plain", "doc": "finance-membership-tor"}
+{"q": "How often does the Finance and Strategy Committee meet?", "answer": "Meetings will be scheduled at least quarterly", "type": "plain", "doc": "Information-technology-committee-TOR"}
+{"q": "Who is the chair of the Finance and Strategy Committee?", "answer": "Mark Johnson", "type": "plain", "doc": "Information-technology-committee-TOR"}
+{"q": "How many members can the Safety and Risk Committee have?", "answer": "up to 9 members, the majority of whom will be external members", "type": "plain", "doc": "risk-membership-tor"}
+{"q": "Are most members of the safety and risk committee from outside the university?", "answer": "majority of whom will be external members", "type": "para", "doc": "risk-membership-tor"}
+{"q": "How many regular meetings does the Safety and Risk Committee hold each year?", "answer": "Four regular meetings per annum", "type": "plain", "doc": "risk-membership-tor"}
+{"q": "Who chairs the Safety and Risk Committee?", "answer": "James Hooke", "type": "plain", "doc": "finance-membership-tor"}
+{"q": "Who chairs the IT Committee?", "answer": "Gerard Florian", "type": "plain", "doc": "Information-technology-committee-TOR"}
+{"q": "What is the maximum membership of the Technology Committee?", "answer": "Composition – maximum 8", "type": "plain", "doc": "Information-technology-committee-TOR"}
+{"q": "What does the Technology Committee oversee?", "answer": "technology capability, platforms, systems and related infrastructure", "type": "plain", "doc": "Information-technology-committee-TOR"}
+{"q": "Which officers normally attend the technology committee, e.g. the CIO?", "answer": "Chief Information Officer", "type": "para", "doc": "Information-technology-committee-TOR"}
+{"q": "Who is the Chair of the Honorary Degrees Committee?", "answer": "The Chancellor is the Chair of the Committee", "type": "plain", "doc": "hon-degrees-membership-tor"}
+{"q": "What is the quorum for the Honorary Degrees Committee?", "answer": "Quorum for the Honorary Degrees Committee is four", "type": "plain", "doc": "hon-degrees-membership-tor"}
+{"q": "How many people must attend for the honorary degrees committee to make a decision?", "answer": "Quorum for the Honorary Degrees Committee is four", "type": "para", "doc": "hon-degrees-membership-tor"}
+{"q": "How many regular meetings does the Honorary Degrees Committee hold per year?", "answer": "Two regular meetings per annum", "type": "plain", "doc": "hon-degrees-membership-tor"}
+{"q": "Who chairs the Investment Sub-Committee?", "answer": "Kate Howitt", "type": "plain", "doc": "finance-membership-tor"}
+{"q": "What is the purpose of the Investment Sub-Committee?", "answer": "design, monitor and implement the investment policy", "type": "plain", "doc": "investment-membership-tor"}
+{"q": "For how long can the investment sub-committee chair serve?", "answer": "Chair for a term of up to three years", "type": "para", "doc": "investment-membership-tor"}
+{"q": "How often is investment performance monitored against benchmarks?", "answer": "monitor performance on a quarterly basis", "type": "plain", "doc": "investment-membership-tor"}
+{"q": "What is the quorum of the Remuneration and People Committee?", "answer": "The quorum for the Committee is four", "type": "plain", "doc": "remuneration-people-membership-TOR"}
+{"q": "What is the quorum when the Vice-Chancellor's pay is being discussed?", "answer": "for which the quorum is three", "type": "para", "doc": "remuneration-people-membership-TOR"}
+{"q": "Who normally attends Remuneration and People Committee meetings?", "answer": "The Chief People Officer will normally attend each meeting", "type": "plain", "doc": "remuneration-people-membership-TOR"}
+{"q": "How many meetings a year does the Remuneration and People Committee hold?", "answer": "Three regular meetings per annum", "type": "plain", "doc": "remuneration-people-membership-TOR"}
+{"q": "What is the quorum for an Academic Board meeting?", "answer": "quorum for a Board Meeting is 20 members", "type": "plain", "doc": "academic-board-standing-orders"}
+{"q": "How many members must be present for the academic board to meet?", "answer": "quorum for a Board Meeting is 20 members", "type": "para", "doc": "academic-board-standing-orders"}
+{"q": "How many Academic Board meetings must be held each year?", "answer": "minimum of six meetings of the Board per annum", "type": "plain", "doc": "academic-board-standing-orders"}
+{"q": "How much notice is given before an Academic Board meeting?", "answer": "At least five working days", "type": "plain", "doc": "academic-board-standing-orders"}
+{"q": "Can an absent Academic Board member send a proxy?", "answer": "will not be entitled to a proxy", "type": "para", "doc": "academic-board-standing-orders"}
+{"q": "What happens if the academic board does not reach quorum in 15 minutes?", "answer": "the Chair will adjourn the meeting", "type": "para", "doc": "academic-board-standing-orders"}
+{"q": "How can the Standing Orders be changed?", "answer": "two-thirds majority vote of Board members present", "type": "plain", "doc": "academic-board-standing-orders"}
+{"q": "Who can request an extraordinary meeting of the Academic Board?", "answer": "written request of at least 10 members of the Board", "type": "plain", "doc": "academic-board-standing-orders"}
+{"q": "Who is the President of the Academic Board?", "answer": "Professor Alex Steel", "type": "plain", "doc": "academic-board-membership"}
+{"q": "How long is the term of the Academic Board President?", "answer": "The term of office of a President is two years", "type": "plain", "doc": "faqs-ab-uni-committees"}
+{"q": "How many terms in a row can the AB president serve?", "answer": "no more than three consecutive terms", "type": "para", "doc": "faqs-ab-uni-committees"}
+{"q": "Can non-members attend Academic Board meetings and vote?", "answer": "can seek permission to attend meetings as observers but cannot vote", "type": "para", "doc": "faqs-ab-uni-committees"}
+{"q": "How long do elected students serve on the Academic Board?", "answer": "hold office for a term of 2 years", "type": "para", "doc": "faqs-ab-uni-committees"}
+{"q": "Who does the Academic Board President report to?", "answer": "reports to Council on the proceedings of the Academic Board", "type": "plain", "doc": "president-deputy-president-roles"}
+{"q": "Which principles must Council appointments comply with?", "answer": "merit, fairness, diversity and integrity", "type": "plain", "doc": "council-appointment-policy"}
+{"q": "Does the Council Appointment Policy apply to elected members?", "answer": "Elected members of the Council", "type": "para", "doc": "council-appointment-policy"}
+{"q": "What gender balance does the appointment policy pay attention to?", "answer": "less than a 50 per cent balance", "type": "para", "doc": "council-appointment-policy"}
